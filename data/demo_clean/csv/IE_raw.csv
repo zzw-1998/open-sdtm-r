@@ -1,0 +1,4 @@
+"SITENM","SITEID","PSTUDYID","STUDYID","SUBJID","SUBJSTA","VISIT","VISITNUM","FORMNM","FORMOID","RECREP","IESPID","IETESTCD","IECAT","IEORRES","IEDTC"
+"Synthetic General Hospital A","101","OPEN-SDTM-001","OPEN-SDTM-001","008","Screen Failure","Screening",10,"Inclusion Exclusion","IE",1,"IE-101-008-01","INCL01","1","N","2026-01-20T11:30"
+"Synthetic Clinical Center B","102","OPEN-SDTM-001","OPEN-SDTM-001","008","Screen Failure","Screening",10,"Inclusion Exclusion","IE",1,"IE-102-008-01","INCL02","1","N","2026-02-05T11:30"
+"Synthetic Medical Institute C","103","OPEN-SDTM-001","OPEN-SDTM-001","008","Screen Failure","Screening",10,"Inclusion Exclusion","IE",1,"IE-103-008-01","EXCL01","2","Y","2026-02-21T11:30"

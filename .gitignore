@@ -1,0 +1,20 @@
+# R session and workspace files
+.Rhistory
+.RData
+.RDataTmp
+.Ruserdata/
+
+# RStudio project state
+.Rproj.user/
+
+# Pipeline output, including tests/verify_all.R work files
+output/
+
+# Optional private de-identification denylist. See local/deid-denylist.example.txt.
+local/deid-denylist.txt
+
+# Logs and temporary files
+*.log
+*.tmp
+*~
+~$*

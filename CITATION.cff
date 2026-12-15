@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: OpenSDTM-R
+message: If you use this software, please cite it using this metadata.
+type: software
+authors:
+  - name: OpenSDTM-R contributors
+repository-code: https://github.com/zzw-1998/open-sdtm-r
+url: https://github.com/zzw-1998/open-sdtm-r
+abstract: >-
+  A pure-R studio that converts a fully synthetic study to CDISC SDTMIG 3.4
+  and SDTM 2.0, writes SAS Transport v5, and runs automated QC.
+license: MIT
+version: 0.2.0
+keywords:
+  - CDISC
+  - SDTM
+  - SDTMIG
+  - synthetic data
+  - SAS transport

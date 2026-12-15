@@ -1,0 +1,23 @@
+Package: OpenSDTMR
+Title: Synthetic CDISC SDTMIG 3.4 Conversion and QC Studio
+Version: 0.2.0
+Authors@R: person("OpenSDTM-R contributors", role = c("aut", "cre"))
+Description: Pure-R conversion of a fully synthetic study to CDISC SDTMIG 3.4
+    and SDTM 2.0, with SAS Transport v5 export and automated QC. This DESCRIPTION
+    is the dependency manifest for scripts/setup_and_launch.R. Run the studio
+    from the repository scripts rather than installing this tree as a package.
+License: MIT
+Encoding: UTF-8
+Depends: R (>= 4.3.0)
+Imports:
+    shiny (>= 1.8.0),
+    bslib (>= 0.7.0),
+    DT (>= 0.31),
+    plotly (>= 4.10.4),
+    haven (>= 2.5.4),
+    labelled (>= 2.12.0),
+    openxlsx (>= 4.2.5),
+    jsonlite (>= 1.8.8),
+    htmltools (>= 0.5.7),
+    zip (>= 2.3.0),
+    fontawesome (>= 0.5.2)

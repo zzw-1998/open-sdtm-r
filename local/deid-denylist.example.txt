@@ -1,0 +1,9 @@
+# Optional private denylist for the OpenSDTM-R de-identification audit.
+# Copy this file to local/deid-denylist.txt (gitignored) or set OPENSDTM_DEID_DENYLIST.
+# One entry per line. Blank lines and lines starting with # are ignored.
+# A line is a literal token, matched case-insensitively, and must be at least 3 characters.
+# A line that starts with re: is a Perl regular expression.
+# Do not commit real names, usernames, study codes, or institution names.
+#
+# EXAMPLE-TOKEN
+# re:EXAMPLE-[0-9]{4}
